@@ -1,0 +1,1 @@
+Upload index.html, manifest.json, sw.js and icon.svg to the ROOT of a GitHub repository. Enable GitHub Pages: Settings > Pages > Deploy from a branch > main > /(root). Open the HTTPS Pages URL in Chrome and choose Install app / Add to Home screen. Simple calculator only; no saved records or background alerts.
